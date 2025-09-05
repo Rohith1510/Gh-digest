@@ -1,14 +1,7 @@
 {
-  "name": "github-digest",
-  "build": {
-    "commands": [
-      "npm install",
-      "npm run build"
-    ]
-  },
-  "install": "npm install",
+  "version": 2,
+  "name": "gh-digest-frontend",
   "framework": "nextjs",
-  "outputDirectory": ".next",
   "buildCommand": "npm run build",
-  "startCommand": "npm start"
+  "outputDirectory": ".next"
 }
