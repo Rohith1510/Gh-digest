@@ -1,0 +1,14 @@
+{
+  "name": "github-digest",
+  "build": {
+    "commands": [
+      "npm install",
+      "npm run build"
+    ]
+  },
+  "install": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "buildCommand": "npm run build",
+  "startCommand": "npm start"
+}
